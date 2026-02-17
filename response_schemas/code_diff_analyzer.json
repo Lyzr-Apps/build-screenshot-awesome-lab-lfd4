@@ -1,0 +1,38 @@
+{
+  "agent_name": "Code Diff Analyzer Agent",
+  "agent_id": "69949e2718d02cdc91911aca",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "change_summary": "string",
+    "potential_bugs": [
+      {
+        "severity": "string",
+        "description": "string",
+        "location": "string",
+        "suggestion": "string"
+      }
+    ],
+    "breaking_changes": [
+      {
+        "change": "string",
+        "impact": "string",
+        "migration_hint": "string"
+      }
+    ],
+    "impact_assessment": {
+      "level": "string",
+      "summary": "string",
+      "backward_compatible": "boolean",
+      "performance_impact": "string"
+    },
+    "suggestions": [
+      {
+        "type": "string",
+        "description": "string",
+        "priority": "string"
+      }
+    ]
+  }
+}

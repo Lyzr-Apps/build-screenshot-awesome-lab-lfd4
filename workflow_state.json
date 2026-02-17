@@ -1,0 +1,10 @@
+{
+  "agents": {
+    "code_diff_analyzer": {
+      "agent_id": "69949e2718d02cdc91911aca",
+      "name": "Code Diff Analyzer Agent",
+      "model": "claude-sonnet-4-5",
+      "provider": "anthropic"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Code Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "code_diff_analyzer",
+      "type": "Agent",
+      "label": "Code Diff Analyzer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "code_diff_analyzer"
+    },
+    {
+      "source": "code_diff_analyzer",
+      "target": "output_node"
+    }
+  ]
+}

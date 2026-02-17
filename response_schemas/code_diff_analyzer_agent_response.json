@@ -1,0 +1,70 @@
+{
+  "agent_name": "Code Diff Analyzer Agent",
+  "agent_id": "69949e2718d02cdc91911aca",
+  "description": "Analyzes code differences between original and modified versions, provides semantic summary of changes, detects potential bugs or breaking changes, assesses impact of modifications, and offers refactoring suggestions based on the programming language context",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "change_summary": "string",
+    "potential_bugs": [
+      {
+        "severity": "string",
+        "description": "string",
+        "location": "string",
+        "suggestion": "string"
+      }
+    ],
+    "breaking_changes": [
+      {
+        "change": "string",
+        "impact": "string",
+        "migration_hint": "string"
+      }
+    ],
+    "impact_assessment": {
+      "level": "string",
+      "summary": "string",
+      "backward_compatible": "boolean",
+      "performance_impact": "string"
+    },
+    "suggestions": [
+      {
+        "type": "string",
+        "description": "string",
+        "priority": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "change_summary": "A comprehensive summary of all code changes grouped by type",
+    "potential_bugs": [
+      {
+        "severity": "low, medium, high, or critical",
+        "description": "Description of the potential bug",
+        "location": "Where in the code the issue is",
+        "suggestion": "How to fix it"
+      }
+    ],
+    "breaking_changes": [
+      {
+        "change": "What breaking change was detected",
+        "impact": "Impact of this breaking change",
+        "migration_hint": "How to handle the migration"
+      }
+    ],
+    "impact_assessment": {
+      "level": "minor, moderate, major, or critical",
+      "summary": "Overall impact summary",
+      "backward_compatible": false,
+      "performance_impact": "Assessment of performance implications"
+    },
+    "suggestions": [
+      {
+        "type": "refactoring, performance, readability, or best-practice",
+        "description": "The suggestion",
+        "priority": "low, medium, or high"
+      }
+    ]
+  }
+}
